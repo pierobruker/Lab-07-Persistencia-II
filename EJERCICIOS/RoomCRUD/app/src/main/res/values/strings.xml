@@ -1,0 +1,11 @@
+<resources>
+    <string name="txt_codigo">Código</string>
+    <string name="txt_description">Descripción</string>
+    <string name="txt_precio">Precio</string>
+    <string name="BotonRegistrar">Registrar</string>
+    <string name="BotonBuscar">Buscar</string>
+    <string name="BotonModificar">Modificar</string>
+    <string name="BotonEliminar">Eliminar</string>
+    <string name="app_name">Room CRUD con Flow</string>
+    <string name="total_productos">Total productos: %1$d</string>
+</resources>
